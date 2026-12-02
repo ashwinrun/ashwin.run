@@ -382,6 +382,21 @@
         else window.addEventListener("load", start);
       })();
     </script>
+    <!-- psst, security folks: ↑ ↑ ↓ ↓ ← → ← → b a  (or see /.well-known/security.txt) -->
+    <a href="/vuln-test/" id="sec-egg" hidden style="position:fixed;bottom:16px;right:16px;z-index:9999;background:#2f2f2f;color:#f5f5dc;padding:8px 12px;border-radius:6px;font-family:monospace;font-size:13px;">&#128274; red team? try /vuln-test</a>
+    <script>
+      (function () {
+        var code = ["ArrowUp","ArrowUp","ArrowDown","ArrowDown","ArrowLeft","ArrowRight","ArrowLeft","ArrowRight","b","a"];
+        var i = 0;
+        document.addEventListener("keydown", function (e) {
+          i = e.key === code[i] ? i + 1 : (e.key === code[0] ? 1 : 0);
+          if (i === code.length) {
+            document.getElementById("sec-egg").hidden = false;
+            i = 0;
+          }
+        });
+      })();
+    </script>
     <footer></footer>
   </body>
 </html>
