@@ -157,6 +157,7 @@
           document.getElementById("auth-out").textContent = "Access denied.";
         }
       }
+      if (localStorage.getItem("isAdmin") === "true") fakeLogin();
 
       // ---- challenge 4: simulated SQL injection ----
       var USERS = [
