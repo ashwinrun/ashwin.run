@@ -1,0 +1,6 @@
+Contact: mailto:aramaswamis@gmail.com
+Expires: 2027-12-31T23:59:59Z
+Preferred-Languages: en
+Canonical: https://ashwin.run/.well-known/security.txt
+# Looking for something to break? Intentionally vulnerable sandbox:
+# https://ashwin.run/vuln-test/
