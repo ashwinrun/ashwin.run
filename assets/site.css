@@ -419,17 +419,9 @@ footer {
     grid-column: span 3;
   }
 
-  .right-column > p:nth-child(6) {
-    grid-column: span 5;
-  }
-
-  .right-column > p:nth-child(7) {
-    grid-column: span 3;
-  }
-
   .right-column > p {
     padding: clamp(16px, 2.6vh, 26px) 20px;
-    font-size: clamp(12.5px, min(calc(1vh + 6.2px), calc(1.4vw - 3px)), 15px);
+    font-size: clamp(12.5px, min(calc(1.05vh + 6.6px), calc(1.4vw - 3px)), 15px);
     line-height: 1.55;
   }
 
@@ -437,10 +429,6 @@ footer {
   .logo-pair {
     height: clamp(76px, 12vh, 130px);
     margin: -6px 0 12px;
-  }
-
-  .note-image.full {
-    height: auto;
   }
 
   .logo-pair {
