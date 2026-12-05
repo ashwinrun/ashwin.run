@@ -5,6 +5,9 @@
     <image:image>
       <image:loc>https://ashwin.run/assets/ashwin-ramaswami.jpg</image:loc>
     </image:image>
+    <image:image>
+      <image:loc>https://ashwin.run/assets/corridor-founders.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://ashwin.run/writing/</loc>
