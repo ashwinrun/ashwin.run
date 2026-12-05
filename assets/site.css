@@ -439,6 +439,10 @@ footer {
     margin: -6px 0 12px;
   }
 
+  .note-image.full {
+    height: auto;
+  }
+
   .logo-pair {
     gap: 44px;
   }
