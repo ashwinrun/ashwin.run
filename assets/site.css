@@ -99,6 +99,14 @@ footer {
   text-align: center;
 }
 
+.profile-links {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  margin: 0 0 0.75rem;
+  font-size: 0.85em;
+}
+
 .profile-quote {
   width: 100%;
   margin: 0 0 2rem;
